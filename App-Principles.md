@@ -4,9 +4,9 @@ Hierarchical (ordered) lists for determining feature inclusion.
 Excluded features will not influence design.
 
 
-`Key:`
-`- Principle (ordered)`
-`- Example features`
+> Key:
+> - Principle (ordered)
+> - Example features
 
 
 ## Essential (must have):
@@ -43,5 +43,5 @@ Excluded features will not influence design.
   - Fuel statistics
 
 
-Excluded (will not have):
+## Excluded (will not have):
 - Support peripheral UI devices (smart watches, PDAs, garmins, etc)
