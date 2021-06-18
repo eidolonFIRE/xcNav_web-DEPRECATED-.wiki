@@ -6,7 +6,7 @@ Excluded features will not influence design.
 
 > Key:
 > - Principle (ordered)
-> - Example features
+>   - Example features
 
 
 ## Essential (must have):
